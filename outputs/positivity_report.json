@@ -1,0 +1,20 @@
+{
+  "primary_cut": "sellout",
+  "primary_cut_rationale": "Theory-driven categorical boundary (mechanism saturation at capacity); not chosen on overlap. Overlap governs estimand and trimming only.",
+  "positivity": {
+    "strict_violation": false,
+    "sellout_ESS_ATE_pct_logistic": 72.0,
+    "sellout_ESS_ATE_pct_rf": 73.7,
+    "median_ESS_ATE_pct_logistic": 82.7,
+    "sellout_tail_pct_.10_.90": 4.24
+  },
+  "decisions": {
+    "sellout_primary_estimand": "ATT",
+    "sellout_ATE_status": "secondary; reported only under the trimming rule below",
+    "median_primary_estimand": "ATE (well-supported; robustness contrast)",
+    "trimming_rule_IPW_ATE": "restrict to propensity in [0.10, 0.90] (common-support trim)",
+    "matching_rule_ATT": "propensity-score nearest neighbour with caliper = 0.2 * SD(logit propensity)",
+    "propensity_primary": "logistic",
+    "propensity_triangulation": "random forest"
+  }
+}

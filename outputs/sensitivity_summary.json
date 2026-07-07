@@ -1,0 +1,9 @@
+{
+  "n_specifications": 46,
+  "ATT_min": -0.471,
+  "ATT_max": 0.241,
+  "ATT_median": -0.08449999999999999,
+  "share_negative": 0.6521739130434783,
+  "confounder_deltabeta_to_reach_+0.5": 0.6600395303487512,
+  "max_observed_covariate_fouls_per_sd": 0.3176938285760884
+}

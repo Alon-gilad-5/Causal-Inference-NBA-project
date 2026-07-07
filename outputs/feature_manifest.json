@@ -1,0 +1,112 @@
+{
+  "outcome": "foul_diff",
+  "outcome_definition": "away_pf - home_pf (positive => home-favoring officiating)",
+  "treatments": {
+    "median": {
+      "column": "T_median",
+      "cut": 0.9818123462073391
+    },
+    "sellout": {
+      "column": "T_sellout",
+      "cut": 1.0
+    }
+  },
+  "confounders_by_group": {
+    "C1_star_presence": [
+      "home_active_all_stars",
+      "away_active_all_stars"
+    ],
+    "C2_team_quality": [
+      "home_winpct_before",
+      "away_winpct_before",
+      "home_league_rank",
+      "away_league_rank",
+      "home_minus_away_winpct_before",
+      "home_minus_away_league_rank",
+      "abs_league_rank_gap",
+      "both_teams_top10_before"
+    ],
+    "C3_game_importance": [
+      "regular_season_rivalry_game",
+      "geographic_rivalry_game",
+      "season_series_game_number"
+    ],
+    "C4_season_era": [
+      "season"
+    ],
+    "C5_scheduling_rest": [
+      "is_weekend",
+      "day_of_week_num",
+      "home_days_since_last_game",
+      "away_days_since_last_game",
+      "home_minus_away_rest_days"
+    ],
+    "C6_recent_form": [
+      "home_last5_winpct_before",
+      "away_last5_winpct_before",
+      "home_minus_away_last5_winpct_before",
+      "home_current_streak_before",
+      "away_current_streak_before"
+    ]
+  },
+  "confounder_columns_numeric": [
+    "home_active_all_stars",
+    "away_active_all_stars",
+    "home_winpct_before",
+    "away_winpct_before",
+    "home_league_rank",
+    "away_league_rank",
+    "home_minus_away_winpct_before",
+    "home_minus_away_league_rank",
+    "abs_league_rank_gap",
+    "both_teams_top10_before",
+    "regular_season_rivalry_game",
+    "geographic_rivalry_game",
+    "season_series_game_number",
+    "is_weekend",
+    "day_of_week_num",
+    "home_days_since_last_game",
+    "away_days_since_last_game",
+    "home_minus_away_rest_days",
+    "home_last5_winpct_before",
+    "away_last5_winpct_before",
+    "home_minus_away_last5_winpct_before",
+    "home_current_streak_before",
+    "away_current_streak_before"
+  ],
+  "categorical_confounders": [
+    "season"
+  ],
+  "excluded_post_treatment": [
+    "home_points",
+    "away_points",
+    "home_win",
+    "away_win",
+    "home_fg2m",
+    "home_fg2a",
+    "home_fg2_pct",
+    "home_fg3m",
+    "home_fg3a",
+    "home_fg3_pct",
+    "home_ftm",
+    "home_fta",
+    "home_ft_pct",
+    "away_fg2m",
+    "away_fg2a",
+    "away_fg2_pct",
+    "away_fg3m",
+    "away_fg3a",
+    "away_fg3_pct",
+    "away_ftm",
+    "away_fta",
+    "away_ft_pct",
+    "home_pf",
+    "away_pf"
+  ],
+  "cleaning": {
+    "outlier_occupancy_cut": 1.2,
+    "n_rows_final": 4836,
+    "n_rows_raw": 4915
+  },
+  "random_seed": 268
+}

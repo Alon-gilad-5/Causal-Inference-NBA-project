@@ -1,0 +1,11 @@
+cut,estimand,estimator,estimate,ci_low,ci_high
+sell-out,ATT,S-learner,-0.137,-0.393,0.149
+sell-out,ATT,T-learner,-0.215,-0.493,0.079
+sell-out,ATT,IPW (Hájek),-0.195,-0.502,0.133
+sell-out,ATT,Matching,-0.094,-0.456,0.198
+sell-out,"ATE (trimmed [0.10,0.90])",S-learner,-0.117,-0.389,0.177
+sell-out,"ATE (trimmed [0.10,0.90])",T-learner,-0.056,-0.348,0.229
+sell-out,"ATE (trimmed [0.10,0.90])",IPW (Hájek),-0.099,-0.406,0.19
+median,ATE,S-learner,0.148,-0.135,0.438
+median,ATE,T-learner,0.158,-0.125,0.44
+median,ATE,IPW (Hájek),0.125,-0.163,0.416
